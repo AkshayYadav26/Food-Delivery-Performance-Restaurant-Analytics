@@ -1,0 +1,13 @@
+KPI,Value
+Total Orders,1000.0
+Delivered Orders,919.0
+Cancelled Orders,81.0
+Average Delivery Time (Minutes),37.04
+Average Restaurant Rating,4.26
+On-Time Orders,633.0
+Delayed Orders,286.0
+On-Time Delivery Percentage,68.88
+Cancellation Rate Percentage,8.1
+Missing Customer Ratings,0.0
+Missing Customer Rating Percentage,0.0
+Delivered Order Sales Value,772525.0
